@@ -1,0 +1,11 @@
+{
+  "architecture": "ResNet18",
+  "classes": 50,
+  "best_validation_accuracy": 0.9377777777777778,
+  "test_top1_accuracy": 0.9088888888888889,
+  "test_loss": 0.7498593579398262,
+  "device": "cuda",
+  "epochs_completed": 12,
+  "target_top1_accuracy_from_SRS": 0.8,
+  "target_met": true
+}

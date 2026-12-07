@@ -1,0 +1,30 @@
+[
+  {
+    "name": "best_model.pth",
+    "url": "https://drive.google.com/uc?export=download&id=1JthgNyGKvw6s9D3lVXCiri2S9FMCXUv8",
+    "bytes": 44889163,
+    "sha256": "049b23ee12407b8495656b2e5b49e6ba7f8d14594d3804bbbc5a1e2931fa986d",
+    "storage": "external"
+  },
+  {
+    "name": "class_names.json",
+    "url": "https://drive.google.com/uc?export=download&id=1bjVThza6OamVw4hQZHbDbed9lBHOePf0",
+    "bytes": 605,
+    "sha256": "7e48ca7a5501a4a21038980a42e327f4c1c2aa9ce61110173fe01e98207709fa",
+    "storage": "repository"
+  },
+  {
+    "name": "metrics.json",
+    "url": "https://drive.google.com/uc?export=download&id=1VNWwhrB_M_Pn5zz7eYZ8GmsB8e25FQs1",
+    "bytes": 286,
+    "sha256": "ebd068916feec684135a28916542c677ede1fcdc78f2eeab65e36d411757dcfb",
+    "storage": "repository"
+  },
+  {
+    "name": "training_history.csv",
+    "url": "https://drive.google.com/uc?export=download&id=1D34thTYbULRE0rhpk92qIitmg6xpyXtP",
+    "bytes": 965,
+    "sha256": "97d1d12a9c0281b0a3e1c9b72f705e7b2eef9797b2bc6881c2a5a22c23a8a194",
+    "storage": "repository"
+  }
+]
