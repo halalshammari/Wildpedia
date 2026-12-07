@@ -21,7 +21,9 @@ Passed:
   missing species (404) and invalid UUID (422), with a stub database.
 - `npm ci --ignore-scripts`, `npm run build` and `npm run lint` passed using
   Node.js 24.11.1 with the unchanged supplied frontend lockfile.
-- `git diff --check` passed.
+- Whitespace review found preserved Windows CRLF line endings and an existing
+  whitespace-only line at `database/schema.sql:35`. With CRLF accepted, that
+  source line is the only warning; original source bytes were retained.
 
 Limitations and follow-up:
 
