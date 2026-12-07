@@ -1,0 +1,653 @@
+[
+  {
+    "source": "wildpedia_database/final_validation.sql",
+    "destination": "tests/database/final_validation.sql",
+    "source_sha256": "d63c577e15fe8bffade151accd9fe3b0953f7972e1e6dd82e70f99f8a39e0ab2",
+    "import_sha256": "d63c577e15fe8bffade151accd9fe3b0953f7972e1e6dd82e70f99f8a39e0ab2",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/.env.example",
+    "destination": "backend/.env.example",
+    "source_sha256": "84cb813297d7bb435099bc93c3cd4a8964409e419245ccbb88df5de806f984b2",
+    "import_sha256": "84cb813297d7bb435099bc93c3cd4a8964409e419245ccbb88df5de806f984b2",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/.gitignore",
+    "destination": "backend/.gitignore",
+    "source_sha256": "7b3a95b18da503b030fa4e56900b6bee453a8276f088b032436d066d94cb56d3",
+    "import_sha256": "7b3a95b18da503b030fa4e56900b6bee453a8276f088b032436d066d94cb56d3",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/database.py",
+    "destination": "backend/database.py",
+    "source_sha256": "99f1624a48cbbc8a0136595825b4927623fce1965b0d1497f601b0e359ee51fc",
+    "import_sha256": "99f1624a48cbbc8a0136595825b4927623fce1965b0d1497f601b0e359ee51fc",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/frontend/.gitignore",
+    "destination": "frontend/.gitignore",
+    "source_sha256": "fe718e7babb14f3cbad2d97f08889b9ce5215ed3fe0e43b2b8cfbfb3b9b844e8",
+    "import_sha256": "fe718e7babb14f3cbad2d97f08889b9ce5215ed3fe0e43b2b8cfbfb3b9b844e8",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/frontend/eslint.config.js",
+    "destination": "frontend/eslint.config.js",
+    "source_sha256": "0197d9a843aaae267303c4d1ab1a43afad1afacc7646cdf6cf94a5af6b815fb8",
+    "import_sha256": "0197d9a843aaae267303c4d1ab1a43afad1afacc7646cdf6cf94a5af6b815fb8",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/frontend/index.html",
+    "destination": "frontend/index.html",
+    "source_sha256": "67b571f16b69fd5e27feab5053d062dfae38e97ddb820f26881f05374582d2d7",
+    "import_sha256": "67b571f16b69fd5e27feab5053d062dfae38e97ddb820f26881f05374582d2d7",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/frontend/package-lock.json",
+    "destination": "frontend/package-lock.json",
+    "source_sha256": "8150b48b8f5e49494b6b2174e7662294c1c85bb5c112313df10c03072d87c090",
+    "import_sha256": "8150b48b8f5e49494b6b2174e7662294c1c85bb5c112313df10c03072d87c090",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/frontend/package.json",
+    "destination": "frontend/package.json",
+    "source_sha256": "bf96795516aca3ab8fa3297ee64b7e1c37a77c2ff07749eb7efe7d35a558bb2f",
+    "import_sha256": "bf96795516aca3ab8fa3297ee64b7e1c37a77c2ff07749eb7efe7d35a558bb2f",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/frontend/public/animals/antelope.jpg",
+    "destination": "frontend/public/animals/antelope.jpg",
+    "source_sha256": "b87a3055cfa1a4cd5b15ccf6675faaef2df2454b401ae68e3cd361d49f8836b9",
+    "import_sha256": "b87a3055cfa1a4cd5b15ccf6675faaef2df2454b401ae68e3cd361d49f8836b9",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/frontend/public/animals/badger.jpg",
+    "destination": "frontend/public/animals/badger.jpg",
+    "source_sha256": "3b9067f217a38f88408965f91c2c4fe4963de8aa4c3663b77a3606982974796a",
+    "import_sha256": "3b9067f217a38f88408965f91c2c4fe4963de8aa4c3663b77a3606982974796a",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/frontend/public/animals/bat.jpg",
+    "destination": "frontend/public/animals/bat.jpg",
+    "source_sha256": "b77417432938bc17eea4cf55d3118d75d5c688563c2467e3f08030fb797f2f3a",
+    "import_sha256": "b77417432938bc17eea4cf55d3118d75d5c688563c2467e3f08030fb797f2f3a",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/frontend/public/animals/bear.jpg",
+    "destination": "frontend/public/animals/bear.jpg",
+    "source_sha256": "e10d4a5920d27a89e14fe45d598350ab952c4a30f49f9bbc55fdec1b4702bbbd",
+    "import_sha256": "e10d4a5920d27a89e14fe45d598350ab952c4a30f49f9bbc55fdec1b4702bbbd",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/frontend/public/animals/bee.jpg",
+    "destination": "frontend/public/animals/bee.jpg",
+    "source_sha256": "8f64aa90dc830e44ecbcaf34a66aaa758c4a4b17f25c31024ef95ba04cd45c79",
+    "import_sha256": "8f64aa90dc830e44ecbcaf34a66aaa758c4a4b17f25c31024ef95ba04cd45c79",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/frontend/public/animals/beetle.jpg",
+    "destination": "frontend/public/animals/beetle.jpg",
+    "source_sha256": "fdda354d5e3b688af85b9e4f913bcc2d798c3f93279302ce78e62a0c2f019f8a",
+    "import_sha256": "fdda354d5e3b688af85b9e4f913bcc2d798c3f93279302ce78e62a0c2f019f8a",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/frontend/public/animals/bison.jpg",
+    "destination": "frontend/public/animals/bison.jpg",
+    "source_sha256": "5c2a4ac96698783830a665342f7aab26ede3c001038e8ab220887db6d79a82b6",
+    "import_sha256": "5c2a4ac96698783830a665342f7aab26ede3c001038e8ab220887db6d79a82b6",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/frontend/public/animals/boar.jpg",
+    "destination": "frontend/public/animals/boar.jpg",
+    "source_sha256": "c34b9ef059f9b9e04754a230fd224bbb262cd0a68bcdcb382f3e6e24a7e27839",
+    "import_sha256": "c34b9ef059f9b9e04754a230fd224bbb262cd0a68bcdcb382f3e6e24a7e27839",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/frontend/public/animals/butterfly.jpg",
+    "destination": "frontend/public/animals/butterfly.jpg",
+    "source_sha256": "8c9ac50272f014bede698fab96613bd34502f58a6bf14287b3425ab1538a0cfe",
+    "import_sha256": "8c9ac50272f014bede698fab96613bd34502f58a6bf14287b3425ab1538a0cfe",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/frontend/public/animals/cat.jpg",
+    "destination": "frontend/public/animals/cat.jpg",
+    "source_sha256": "44d40671c57bfdbc66cec75f5ecbdb7ce88bf4aefe9b41effb1b261b393a6254",
+    "import_sha256": "44d40671c57bfdbc66cec75f5ecbdb7ce88bf4aefe9b41effb1b261b393a6254",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/frontend/public/animals/caterpillar.jpg",
+    "destination": "frontend/public/animals/caterpillar.jpg",
+    "source_sha256": "88186ff1b2c93ca3bc6ea3551d9bef3dd8b37c1f93755f348ec0cfdfcb477a56",
+    "import_sha256": "88186ff1b2c93ca3bc6ea3551d9bef3dd8b37c1f93755f348ec0cfdfcb477a56",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/frontend/public/animals/chimpanzee.jpg",
+    "destination": "frontend/public/animals/chimpanzee.jpg",
+    "source_sha256": "a19dd4d5bbd5f09f7a9c659337b93179b487bd246b83cac07a18a7a366caba81",
+    "import_sha256": "a19dd4d5bbd5f09f7a9c659337b93179b487bd246b83cac07a18a7a366caba81",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/frontend/public/animals/cockroach.jpg",
+    "destination": "frontend/public/animals/cockroach.jpg",
+    "source_sha256": "7fae455a49931681e8203a8bb7c8a735958f8937853b92baf88d232f827e2fb2",
+    "import_sha256": "7fae455a49931681e8203a8bb7c8a735958f8937853b92baf88d232f827e2fb2",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/frontend/public/animals/cow.jpg",
+    "destination": "frontend/public/animals/cow.jpg",
+    "source_sha256": "0e9af84d682ede7fdb9349f0051454947a6b596ecf1b7370e39549e5863e4313",
+    "import_sha256": "0e9af84d682ede7fdb9349f0051454947a6b596ecf1b7370e39549e5863e4313",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/frontend/public/animals/coyote.jpg",
+    "destination": "frontend/public/animals/coyote.jpg",
+    "source_sha256": "9de195dcde66e0ed71a0e3cef2265b4d656e65b4fbf32d3992c793b5df16f5ab",
+    "import_sha256": "9de195dcde66e0ed71a0e3cef2265b4d656e65b4fbf32d3992c793b5df16f5ab",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/frontend/public/animals/crab.jpg",
+    "destination": "frontend/public/animals/crab.jpg",
+    "source_sha256": "25dbcee6ac62d00e66f8a5bfbbc9542cdc3a18346dab9f80c42154f36bafd4b2",
+    "import_sha256": "25dbcee6ac62d00e66f8a5bfbbc9542cdc3a18346dab9f80c42154f36bafd4b2",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/frontend/public/animals/crow.jpg",
+    "destination": "frontend/public/animals/crow.jpg",
+    "source_sha256": "ac8b2bf570017146ae6f2501006b77ff5c6dfaaae1a199ec017010e541ce2608",
+    "import_sha256": "ac8b2bf570017146ae6f2501006b77ff5c6dfaaae1a199ec017010e541ce2608",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/frontend/public/animals/deer.jpg",
+    "destination": "frontend/public/animals/deer.jpg",
+    "source_sha256": "05073afb765181ba996c3b6e690559b2592d55fbdcc08070a19aab7c0daa794e",
+    "import_sha256": "05073afb765181ba996c3b6e690559b2592d55fbdcc08070a19aab7c0daa794e",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/frontend/public/animals/dog.jpg",
+    "destination": "frontend/public/animals/dog.jpg",
+    "source_sha256": "0c289bc9632d8b4be12f3d37b10a6c1303e162ea7431830405c0390d4c5b80b4",
+    "import_sha256": "0c289bc9632d8b4be12f3d37b10a6c1303e162ea7431830405c0390d4c5b80b4",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/frontend/public/animals/dolphin.jpg",
+    "destination": "frontend/public/animals/dolphin.jpg",
+    "source_sha256": "26923157782ecd2c131d5d079376823104cdb722429597a6214053b2431e938d",
+    "import_sha256": "26923157782ecd2c131d5d079376823104cdb722429597a6214053b2431e938d",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/frontend/public/animals/donkey.jpg",
+    "destination": "frontend/public/animals/donkey.jpg",
+    "source_sha256": "57c8ced4348575f2a83b80229d5d38cf50ef1e7ab3581e068a8c943b177bfd26",
+    "import_sha256": "57c8ced4348575f2a83b80229d5d38cf50ef1e7ab3581e068a8c943b177bfd26",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/frontend/public/animals/dragonfly.jpg",
+    "destination": "frontend/public/animals/dragonfly.jpg",
+    "source_sha256": "35673067aff0ef480ed2e2c93225f09f783054f8eba1d57bc150f325e45b20fa",
+    "import_sha256": "35673067aff0ef480ed2e2c93225f09f783054f8eba1d57bc150f325e45b20fa",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/frontend/public/animals/duck.jpg",
+    "destination": "frontend/public/animals/duck.jpg",
+    "source_sha256": "1c4cb900b0d0abb77ac2bec66c0397290a9df539b8887a6be17fe2aa2f31fe74",
+    "import_sha256": "1c4cb900b0d0abb77ac2bec66c0397290a9df539b8887a6be17fe2aa2f31fe74",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/frontend/public/animals/eagle.jpg",
+    "destination": "frontend/public/animals/eagle.jpg",
+    "source_sha256": "919a0f2b70ee289e3237ebdf6181c2a9ff11e0f69aa4bee9cb79e96aead974f9",
+    "import_sha256": "919a0f2b70ee289e3237ebdf6181c2a9ff11e0f69aa4bee9cb79e96aead974f9",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/frontend/public/animals/elephant.jpg",
+    "destination": "frontend/public/animals/elephant.jpg",
+    "source_sha256": "b07ac9341e5e928c835320ef67281e908953d51f60fba5e4073f179aadab1123",
+    "import_sha256": "b07ac9341e5e928c835320ef67281e908953d51f60fba5e4073f179aadab1123",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/frontend/public/animals/flamingo.jpg",
+    "destination": "frontend/public/animals/flamingo.jpg",
+    "source_sha256": "2016a8aae1394b6a46912950f6fdfb3788c40f16f7abd9349b5c13e534c4417b",
+    "import_sha256": "2016a8aae1394b6a46912950f6fdfb3788c40f16f7abd9349b5c13e534c4417b",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/frontend/public/animals/fox.jpg",
+    "destination": "frontend/public/animals/fox.jpg",
+    "source_sha256": "7528c66694aa1c855d06415a76063a065857fdfd4c6bf2b6d4fda33db19f6f59",
+    "import_sha256": "7528c66694aa1c855d06415a76063a065857fdfd4c6bf2b6d4fda33db19f6f59",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/frontend/public/animals/goat.jpg",
+    "destination": "frontend/public/animals/goat.jpg",
+    "source_sha256": "cb9f1132d78536eb14580d177c05f1620f970fc5e1ac96e910e0c2f965cdd4a8",
+    "import_sha256": "cb9f1132d78536eb14580d177c05f1620f970fc5e1ac96e910e0c2f965cdd4a8",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/frontend/public/animals/goldfish.jpg",
+    "destination": "frontend/public/animals/goldfish.jpg",
+    "source_sha256": "b2d26c03379a6dcc8b6c2a518c3c31065a6c0782bd7e3a5ad1961acaae3e9edc",
+    "import_sha256": "b2d26c03379a6dcc8b6c2a518c3c31065a6c0782bd7e3a5ad1961acaae3e9edc",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/frontend/public/animals/goose.jpg",
+    "destination": "frontend/public/animals/goose.jpg",
+    "source_sha256": "52c61425b5c283892d289ea51dadd29f8a59dd3c3ff6d57ca48c3f479964b777",
+    "import_sha256": "52c61425b5c283892d289ea51dadd29f8a59dd3c3ff6d57ca48c3f479964b777",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/frontend/public/animals/gorilla.jpg",
+    "destination": "frontend/public/animals/gorilla.jpg",
+    "source_sha256": "e9343a1ff0523d40c8536a8d870603ea4c40905b3bc35762164685ada1911292",
+    "import_sha256": "e9343a1ff0523d40c8536a8d870603ea4c40905b3bc35762164685ada1911292",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/frontend/public/animals/grasshopper.jpg",
+    "destination": "frontend/public/animals/grasshopper.jpg",
+    "source_sha256": "c2a6aae48751855cd9721d5f28e24afb3482999c107796066b94ea536394a28f",
+    "import_sha256": "c2a6aae48751855cd9721d5f28e24afb3482999c107796066b94ea536394a28f",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/frontend/public/animals/hamster.jpg",
+    "destination": "frontend/public/animals/hamster.jpg",
+    "source_sha256": "4728cd8b80b0d1e569d32cba923614c55171fd2f9e1e53022a9ceb1f9142473d",
+    "import_sha256": "4728cd8b80b0d1e569d32cba923614c55171fd2f9e1e53022a9ceb1f9142473d",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/frontend/public/animals/hare.jpg",
+    "destination": "frontend/public/animals/hare.jpg",
+    "source_sha256": "75e071100a023764f9b8e294e65b448e230e27ca486527f782942535e2bf565b",
+    "import_sha256": "75e071100a023764f9b8e294e65b448e230e27ca486527f782942535e2bf565b",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/frontend/public/animals/hedgehog.jpg",
+    "destination": "frontend/public/animals/hedgehog.jpg",
+    "source_sha256": "b11bc8d053ed2d7e190a7de43dfd4ed5a982e326274996d2a7451234fc7e7c33",
+    "import_sha256": "b11bc8d053ed2d7e190a7de43dfd4ed5a982e326274996d2a7451234fc7e7c33",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/frontend/public/animals/hippopotamus.jpg",
+    "destination": "frontend/public/animals/hippopotamus.jpg",
+    "source_sha256": "07ef7194e7ec12346ac6eb142c6ef3a4c8e9d22bb98824ea357f0fd07337ae4d",
+    "import_sha256": "07ef7194e7ec12346ac6eb142c6ef3a4c8e9d22bb98824ea357f0fd07337ae4d",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/frontend/public/animals/horse.jpg",
+    "destination": "frontend/public/animals/horse.jpg",
+    "source_sha256": "6fc02de96f048c2f1ef96df11b9e8987fbf34d65a1fd3ae67c8ad3d358bdec41",
+    "import_sha256": "6fc02de96f048c2f1ef96df11b9e8987fbf34d65a1fd3ae67c8ad3d358bdec41",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/frontend/public/animals/hyena.jpg",
+    "destination": "frontend/public/animals/hyena.jpg",
+    "source_sha256": "ef3982ea17d5a284fda94a62494dbe4e960c56fc83403db54aaaa7aeccc3ac03",
+    "import_sha256": "ef3982ea17d5a284fda94a62494dbe4e960c56fc83403db54aaaa7aeccc3ac03",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/frontend/public/animals/jellyfish.jpg",
+    "destination": "frontend/public/animals/jellyfish.jpg",
+    "source_sha256": "c072508512bd2c85d03d8d5f6c21808a8e244ae216cd49beb27b45d0bcd83f99",
+    "import_sha256": "c072508512bd2c85d03d8d5f6c21808a8e244ae216cd49beb27b45d0bcd83f99",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/frontend/public/animals/kangaroo.jpg",
+    "destination": "frontend/public/animals/kangaroo.jpg",
+    "source_sha256": "a7eab5a008639f76d0551149e0e8dbe602c5fd1b838eb5ffd4d47f6e9c9659c4",
+    "import_sha256": "a7eab5a008639f76d0551149e0e8dbe602c5fd1b838eb5ffd4d47f6e9c9659c4",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/frontend/public/animals/koala.jpg",
+    "destination": "frontend/public/animals/koala.jpg",
+    "source_sha256": "d303125fecad88f8f3ceffc3902af252d3aa71bdc403d4012a70fb21079b510e",
+    "import_sha256": "d303125fecad88f8f3ceffc3902af252d3aa71bdc403d4012a70fb21079b510e",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/frontend/public/animals/leopard.jpg",
+    "destination": "frontend/public/animals/leopard.jpg",
+    "source_sha256": "5a8dbd458599ba5a908f95ff2eabd398e1bb58626a9cf4f8b90e93b28099087c",
+    "import_sha256": "5a8dbd458599ba5a908f95ff2eabd398e1bb58626a9cf4f8b90e93b28099087c",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/frontend/public/animals/lion.jpg",
+    "destination": "frontend/public/animals/lion.jpg",
+    "source_sha256": "a201c35a941e36e0c4aa69f634e5fa140c3a297d2c1a326d7fdd901bbd97fe01",
+    "import_sha256": "a201c35a941e36e0c4aa69f634e5fa140c3a297d2c1a326d7fdd901bbd97fe01",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/frontend/public/animals/lizard.jpg",
+    "destination": "frontend/public/animals/lizard.jpg",
+    "source_sha256": "65d7005080b692f45df101a124f892b35ad3d3c09c36084e37ff9fafafdb4ae9",
+    "import_sha256": "65d7005080b692f45df101a124f892b35ad3d3c09c36084e37ff9fafafdb4ae9",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/frontend/public/animals/lobster.jpg",
+    "destination": "frontend/public/animals/lobster.jpg",
+    "source_sha256": "e1a3370bf82194b938d710b629e2c828dc5d77a2e5845854c7fe1b1cd1feac60",
+    "import_sha256": "e1a3370bf82194b938d710b629e2c828dc5d77a2e5845854c7fe1b1cd1feac60",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/frontend/public/animals/mouse.jpg",
+    "destination": "frontend/public/animals/mouse.jpg",
+    "source_sha256": "9a9d52928c9934fe608c694d66811c40a40ddfa655cd66b8b153ff1c1fa8c951",
+    "import_sha256": "9a9d52928c9934fe608c694d66811c40a40ddfa655cd66b8b153ff1c1fa8c951",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/frontend/public/animals/octopus.jpg",
+    "destination": "frontend/public/animals/octopus.jpg",
+    "source_sha256": "d3d5ddfe07b4de769627ecf474582a19808a16bf8f49d28b8d55cf4e9a909ab1",
+    "import_sha256": "d3d5ddfe07b4de769627ecf474582a19808a16bf8f49d28b8d55cf4e9a909ab1",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/frontend/public/animals/owl.jpg",
+    "destination": "frontend/public/animals/owl.jpg",
+    "source_sha256": "82caf110e2e93ce03682aafd7ef3057d720f0cba5d1decfa533046cb90dbd9e3",
+    "import_sha256": "82caf110e2e93ce03682aafd7ef3057d720f0cba5d1decfa533046cb90dbd9e3",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/frontend/public/animals/panda.jpg",
+    "destination": "frontend/public/animals/panda.jpg",
+    "source_sha256": "dec843d4f890002c94909c917bc5f6dadc0b7ada89c98b0c610d1e087c3380fe",
+    "import_sha256": "dec843d4f890002c94909c917bc5f6dadc0b7ada89c98b0c610d1e087c3380fe",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/frontend/public/animals/parrot.jpg",
+    "destination": "frontend/public/animals/parrot.jpg",
+    "source_sha256": "e5d7ab456308405623507d162f2a8a07945621dc75e499b684ef9337c7e44b6d",
+    "import_sha256": "e5d7ab456308405623507d162f2a8a07945621dc75e499b684ef9337c7e44b6d",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/frontend/public/favicon.svg",
+    "destination": "frontend/public/favicon.svg",
+    "source_sha256": "61bc9a161de58248288e6905425d7180f0624c2865007b97d763fdac12043a66",
+    "import_sha256": "61bc9a161de58248288e6905425d7180f0624c2865007b97d763fdac12043a66",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/frontend/public/icons.svg",
+    "destination": "frontend/public/icons.svg",
+    "source_sha256": "b45fa506195cfcdef406ba9f0c77b36ddc1a7c224040926ec70abc2fdea7b93a",
+    "import_sha256": "b45fa506195cfcdef406ba9f0c77b36ddc1a7c224040926ec70abc2fdea7b93a",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/frontend/README.md",
+    "destination": "frontend/README.md",
+    "source_sha256": "a460b4dc7e6392e76aa54d844c9261b8db0adb7f967ba8300526456f1dcf5fb4",
+    "import_sha256": "a460b4dc7e6392e76aa54d844c9261b8db0adb7f967ba8300526456f1dcf5fb4",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/frontend/src/App.css",
+    "destination": "frontend/src/App.css",
+    "source_sha256": "6e25a776d3e8102da5bacb3cb99f4a5fc662a2e01e6143140671a556d28c3d5c",
+    "import_sha256": "6e25a776d3e8102da5bacb3cb99f4a5fc662a2e01e6143140671a556d28c3d5c",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/frontend/src/App.jsx",
+    "destination": "frontend/src/App.jsx",
+    "source_sha256": "cd89d89c50ba0fdb81e862872c3d81e04d421debc7d3c07f19c97974654dfae1",
+    "import_sha256": "cd89d89c50ba0fdb81e862872c3d81e04d421debc7d3c07f19c97974654dfae1",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/frontend/src/assets/hero.png",
+    "destination": "frontend/src/assets/hero.png",
+    "source_sha256": "881ffbcaafc212e49addad08846a5b82761355fa20624253af3477ba33262c5c",
+    "import_sha256": "881ffbcaafc212e49addad08846a5b82761355fa20624253af3477ba33262c5c",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/frontend/src/assets/react.svg",
+    "destination": "frontend/src/assets/react.svg",
+    "source_sha256": "35ef61ed53b323ae94a16a8ec659b3d0af3880698791133f23b084085ab1c2e5",
+    "import_sha256": "35ef61ed53b323ae94a16a8ec659b3d0af3880698791133f23b084085ab1c2e5",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/frontend/src/assets/vite.svg",
+    "destination": "frontend/src/assets/vite.svg",
+    "source_sha256": "5be21acd42eb7b896e517f4e0f0f11eb5c5d9e54fbbcebe9453f033008fcca6f",
+    "import_sha256": "5be21acd42eb7b896e517f4e0f0f11eb5c5d9e54fbbcebe9453f033008fcca6f",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/frontend/src/Encyclopedia.jsx",
+    "destination": "frontend/src/Encyclopedia.jsx",
+    "source_sha256": "5fdaf393d255911174a48f3f14bdb8929ca39a17551dd84e356c51b7bc50fec8",
+    "import_sha256": "5fdaf393d255911174a48f3f14bdb8929ca39a17551dd84e356c51b7bc50fec8",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/frontend/src/index.css",
+    "destination": "frontend/src/index.css",
+    "source_sha256": "944e6e12c0067a6767836a78ad6c4095b829f966b44f33bc95cfef1401ab3c10",
+    "import_sha256": "944e6e12c0067a6767836a78ad6c4095b829f966b44f33bc95cfef1401ab3c10",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/frontend/src/main.jsx",
+    "destination": "frontend/src/main.jsx",
+    "source_sha256": "4b4b864dbe45253425d0c925337180ec07e204295179f80f59551216f466f618",
+    "import_sha256": "4b4b864dbe45253425d0c925337180ec07e204295179f80f59551216f466f618",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/frontend/vite.config.js",
+    "destination": "frontend/vite.config.js",
+    "source_sha256": "3be330d6feb8a4bd496fc80abf012e40bee58b8edaae0d4da586d3e61ee31246",
+    "import_sha256": "3be330d6feb8a4bd496fc80abf012e40bee58b8edaae0d4da586d3e61ee31246",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/main.py",
+    "destination": "backend/main.py",
+    "source_sha256": "764c6f460da79db7317dabfc9ade48bc54ae3d76c2d1c590ac9f64eeedbdff5b",
+    "import_sha256": "1620851961fa2f643be5b03a51292ad30ab759ca8bc010687865da8439a788a8",
+    "relocation_edit": true
+  },
+  {
+    "source": "wildpedia_database/Implementation/prepare_images.py",
+    "destination": "backend/prepare_images.py",
+    "source_sha256": "860875ab236ccf248a3b64a4f65e2a02255177539a946c00ff445deee6047cc6",
+    "import_sha256": "5d18cfa1bb00b22c80593ca0bded9194dd9d45f8fe69779fca13faa6b8e9f29e",
+    "relocation_edit": true
+  },
+  {
+    "source": "wildpedia_database/Implementation/README.md",
+    "destination": "docs/original-database-README.md",
+    "source_sha256": "d9caf0ff141d9fb5e6e86ea6f125b03cd7553155fd8b3a7bc71be6942c0494c1",
+    "import_sha256": "d9caf0ff141d9fb5e6e86ea6f125b03cd7553155fd8b3a7bc71be6942c0494c1",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/requirements.txt",
+    "destination": "backend/requirements.txt",
+    "source_sha256": "f89d2c69e2e162b0ef9d7542807aa96f7460c0c82ce8a995a82d22ccd5796215",
+    "import_sha256": "f89d2c69e2e162b0ef9d7542807aa96f7460c0c82ce8a995a82d22ccd5796215",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/species_api.py",
+    "destination": "backend/encyclopedia/species_api.py",
+    "source_sha256": "32eb65f9aa77da4c82f531dccfb3d0847e5ac5c1f3f9a3ff709584152d480630",
+    "import_sha256": "32eb65f9aa77da4c82f531dccfb3d0847e5ac5c1f3f9a3ff709584152d480630",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/Implementation/test_connection.py",
+    "destination": "backend/test_connection.py",
+    "source_sha256": "81ff6b5403ec93c75cbe68cfcefdab0c37dd2d791f9575cc462876776202e64f",
+    "import_sha256": "81ff6b5403ec93c75cbe68cfcefdab0c37dd2d791f9575cc462876776202e64f",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/schema.sql",
+    "destination": "database/schema.sql",
+    "source_sha256": "ede2d8d74bccd578c39542f6453b50c98e247f148d36c21377b7ff296c8c9b04",
+    "import_sha256": "ede2d8d74bccd578c39542f6453b50c98e247f148d36c21377b7ff296c8c9b04",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/schema_update.sql",
+    "destination": "database/schema_update.sql",
+    "source_sha256": "a19c628fc8a198efad5f618a469781bd62c64226b8a2f9073514d37f44847c03",
+    "import_sha256": "a19c628fc8a198efad5f618a469781bd62c64226b8a2f9073514d37f44847c03",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/seed_species.sql",
+    "destination": "database/seed_species.sql",
+    "source_sha256": "1df16823176b635d0ff2c6331ab5383817bb6c1edd69a67c3a29251705aefad0",
+    "import_sha256": "1df16823176b635d0ff2c6331ab5383817bb6c1edd69a67c3a29251705aefad0",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/species.csv",
+    "destination": "database/species.csv",
+    "source_sha256": "d3796374cc096ec94b7d507307d7085427cca6f25754a8ab2e4dbedf021d9d15",
+    "import_sha256": "d3796374cc096ec94b7d507307d7085427cca6f25754a8ab2e4dbedf021d9d15",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/test_queries.sql",
+    "destination": "tests/database/test_queries.sql",
+    "source_sha256": "e34c8ee0eb4f1d7ddc726171777c09bfab49078bf546ce3b2a534f3a914998f4",
+    "import_sha256": "e34c8ee0eb4f1d7ddc726171777c09bfab49078bf546ce3b2a534f3a914998f4",
+    "relocation_edit": false
+  },
+  {
+    "source": "wildpedia_database/update_conservation.sql",
+    "destination": "database/update_conservation.sql",
+    "source_sha256": "b4fea82e7cbe1111bc244d932de23e0f4bdf912700a6a7e4aabe22735a9c1a81",
+    "import_sha256": "b4fea82e7cbe1111bc244d932de23e0f4bdf912700a6a7e4aabe22735a9c1a81",
+    "relocation_edit": false
+  },
+  {
+    "source": "Wildpedia_Phase1_Starter/.gitignore",
+    "destination": "ai_model/.gitignore",
+    "source_sha256": "4be7253cfc3b14b6ccd7e3ff01818380fd60c0c2a3d310f529f62b50586d1680",
+    "import_sha256": "4be7253cfc3b14b6ccd7e3ff01818380fd60c0c2a3d310f529f62b50586d1680",
+    "relocation_edit": false
+  },
+  {
+    "source": "Wildpedia_Phase1_Starter/README_AR.md",
+    "destination": "ai_model/README_AR.md",
+    "source_sha256": "52355e61090edf6ef75a105c514febdb33da647fe46090170eae36b5531622d6",
+    "import_sha256": "52355e61090edf6ef75a105c514febdb33da647fe46090170eae36b5531622d6",
+    "relocation_edit": false
+  },
+  {
+    "source": "Wildpedia_Phase1_Starter/requirements.txt",
+    "destination": "ai_model/requirements.txt",
+    "source_sha256": "5e0e40ba3fcb07e376a42e7e5c01a194011102fb2315070c406ced7bd592e92f",
+    "import_sha256": "5e0e40ba3fcb07e376a42e7e5c01a194011102fb2315070c406ced7bd592e92f",
+    "relocation_edit": false
+  },
+  {
+    "source": "Wildpedia_Phase1_Starter/data/class_names.txt",
+    "destination": "ai_model/data/class_names.txt",
+    "source_sha256": "1a7ad18c7f3ce1e71d68893e09608ef330d1b820e8461edc84f2fd7a6597dcc4",
+    "import_sha256": "1a7ad18c7f3ce1e71d68893e09608ef330d1b820e8461edc84f2fd7a6597dcc4",
+    "relocation_edit": false
+  },
+  {
+    "source": "Wildpedia_Phase1_Starter/scripts/predict.py",
+    "destination": "ai_model/scripts/predict.py",
+    "source_sha256": "5214a63eee070e20ab614b96526b021b35f7ef816db92943260f261a53134f2a",
+    "import_sha256": "5214a63eee070e20ab614b96526b021b35f7ef816db92943260f261a53134f2a",
+    "relocation_edit": false
+  },
+  {
+    "source": "Wildpedia_Phase1_Starter/scripts/inspect_dataset.py",
+    "destination": "ai_model/scripts/inspect_dataset.py",
+    "source_sha256": "577c03c395e9014f7d10a4858b8999c24822b16c18c5fb0b0db814dee6be5afd",
+    "import_sha256": "577c03c395e9014f7d10a4858b8999c24822b16c18c5fb0b0db814dee6be5afd",
+    "relocation_edit": false
+  },
+  {
+    "source": "Wildpedia_Phase1_Starter/scripts/prepare_data.py",
+    "destination": "ai_model/scripts/prepare_data.py",
+    "source_sha256": "54653c385a0c28df4405433de3ab17fdedb40fe5aecb2703a496ccfe845f586d",
+    "import_sha256": "54653c385a0c28df4405433de3ab17fdedb40fe5aecb2703a496ccfe845f586d",
+    "relocation_edit": false
+  },
+  {
+    "source": "Wildpedia_Phase1_Starter/scripts/train.py",
+    "destination": "ai_model/scripts/train.py",
+    "source_sha256": "3d26b71deacdc70051c592c5adee0fca5a83699618da876d58dcb07c0e98f61b",
+    "import_sha256": "3d26b71deacdc70051c592c5adee0fca5a83699618da876d58dcb07c0e98f61b",
+    "relocation_edit": false
+  },
+  {
+    "source": "Wildpedia_Phase1_Starter/models/.gitkeep",
+    "destination": "ai_model/models/.gitkeep",
+    "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "import_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "relocation_edit": false
+  },
+  {
+    "source": "Wildpedia_Phase1_Starter/data/raw/.gitkeep",
+    "destination": "ai_model/data/raw/.gitkeep",
+    "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "import_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "relocation_edit": false
+  }
+]

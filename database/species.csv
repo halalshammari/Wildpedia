@@ -1,0 +1,8 @@
+SELECT common_name, scientific_name,
+       taxonomy_class, taxonomy_order,
+       taxonomy_family, habitat, diet,
+       behavior, conservation_status,
+       risk_level, is_hazardous,
+       first_aid_guidance
+FROM species
+ORDER BY common_name;

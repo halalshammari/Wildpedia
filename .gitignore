@@ -221,3 +221,27 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Wildpedia local data, credentials and generated artifacts
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+service-account*.json
+node_modules/
+dist/
+*.backup
+*.dump
+*.zip
+*.pth
+*.pt
+*.onnx
+*.h5
+*.safetensors
+/ai_model/data/raw/*
+!/ai_model/data/raw/.gitkeep
+/ai_model/data/processed/
+.ipynb_checkpoints/
+.DS_Store

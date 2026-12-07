@@ -1,0 +1,12 @@
+# Verification
+
+Database smoke queries are preserved in `database/`. Run them against a fresh,
+seeded development database using the commands in `../docs/setup.md`.
+Expected seed size: 50 unique animal labels, aligned with the model class list.
+These queries display results; they are not a comprehensive assertion suite.
+
+After starting the backend, check `/`, `/api/species`, `/api/species?name=bear`,
+and a returned species UUID. A valid nonexistent UUID should return 404 and an
+invalid UUID should return 422. Check frontend search, filters and detail views.
+Authentication, favorites, scan history and classification tests are pending
+implementation. See `../docs/verification.md` for what was actually run during import.
