@@ -5,14 +5,16 @@ AI-Powered Animal Identification and Information System.
 This branch organizes the existing team contributions. The encyclopedia database,
 FastAPI endpoints and React interface are imported from the database ZIP. Ola's
 training notebook, ResNet18 scripts and recorded results are imported from Drive.
-Authentication, favorites, scan history and the classification API remain unfinished.
+Student 3 adds authentication, favorites and private scan-history screens/APIs.
+The classification API remains unfinished; automatic scan recording awaits its integration.
+See [Student 3 setup and handoff](docs/student3.md).
 
 ```text
 backend/        FastAPI app, database connection and feature modules
-frontend/       Existing React + Tailwind encyclopedia
-database/      PostgreSQL schema, seed and update scripts
+frontend/       React encyclopedia and personal account screens
+database/       PostgreSQL schema, seed and update scripts
 ai_model/       Training source, Colab notebook and small result files
-tests/          Database queries and verification instructions
+tests/          PostgreSQL user-feature tests and database queries
 docs/           Setup, provenance, external resources and verification
 ```
 

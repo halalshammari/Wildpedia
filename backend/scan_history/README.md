@@ -1,5 +1,5 @@
 # Scan History
 
-Not implemented. Placeholder for authenticated scan recording and retrieval.
+Owner-only history/detail/image routes and an internal recording function for Student 1.
 
-Integrate with the existing schema in `database/schema.sql`; do not create a competing schema.
+See [Student 3 guide](../../docs/student3.md) for setup, API details and tests.

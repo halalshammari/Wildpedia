@@ -1,5 +1,5 @@
 # Favorites
 
-Not implemented. Placeholder for authenticated favorite creation, removal and listing.
+Owner-scoped favorite listing, duplicate-safe saving and removal.
 
-Integrate with the existing schema in `database/schema.sql`; do not create a competing schema.
+See [Student 3 guide](../../docs/student3.md) for setup, API details and tests.

@@ -8,5 +8,6 @@ These queries display results; they are not a comprehensive assertion suite.
 After starting the backend, check `/`, `/api/species`, `/api/species?name=bear`,
 and a returned species UUID. A valid nonexistent UUID should return 404 and an
 invalid UUID should return 422. Check frontend search, filters and detail views.
-Authentication, favorites, scan history and classification tests are pending
-implementation. See `../docs/verification.md` for what was actually run during import.
+Automated authentication, favorites and scan-history tests live in `user_features/`;
+see `../docs/student3.md` for the disposable PostgreSQL test setup. Classification
+end-to-end tests remain pending. See `../docs/verification.md` for what was actually run during import.

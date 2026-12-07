@@ -31,7 +31,7 @@ python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
 cp .env.example .env
-# Edit .env with your own local database credentials.
+# Edit .env with your own local database credentials and generated JWT_SECRET.
 python test_connection.py
 python -m uvicorn main:app --reload
 ```
@@ -81,3 +81,8 @@ only the disposable `data/processed` location. The notebook preserves Ola's Cola
 workflow, including `/content/drive/MyDrive/Wildpedia` and starter ZIP paths.
 Adapt those Drive paths to your own copy; it is not a local application launcher.
 The classification API is still a placeholder; inference is currently CLI-only.
+
+## Student 3 account features
+
+See [Student 3 guide](student3.md) for JWT_SECRET setup, account/favorites/history
+usage and the classification integration handoff.

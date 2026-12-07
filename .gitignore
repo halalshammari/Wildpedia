@@ -245,3 +245,6 @@ dist/
 /ai_model/data/processed/
 .ipynb_checkpoints/
 .DS_Store
+
+# Private user scan images
+private_uploads/

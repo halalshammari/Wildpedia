@@ -1,5 +1,5 @@
 # Authentication
 
-Not implemented. Placeholder for registration, password hashing, login and session management.
+Registration, login, logout, JWT sessions, idle expiry and account lockout.
 
-Integrate with the existing schema in `database/schema.sql`; do not create a competing schema.
+See [Student 3 guide](../../docs/student3.md) for setup, API details and tests.
