@@ -5,10 +5,12 @@ from sqlalchemy import text
 from typing import Optional
 from uuid import UUID
 from database import get_db
+from authentication.security import optional_user
 
 router = APIRouter(
     prefix="/api/species",
-    tags=["Animal Encyclopedia"]
+    tags=["Animal Encyclopedia"],
+    dependencies=[Depends(optional_user)]
 )
 
 

@@ -1,3 +1,5 @@
+import { api } from './api.js'
+import FavoriteButton from './FavoriteButton.jsx'
 import { useEffect, useState } from 'react'
 import { Search, Leaf, PawPrint, ArrowLeft, ArrowUpRight, ShieldAlert, SlidersHorizontal } from 'lucide-react'
 
@@ -12,15 +14,13 @@ function AnimalPhoto({ name, profile = false }) {
   </div>
 }
 async function read(url, signal) {
-  const response = await fetch(url, { signal })
-  if (!response.ok) throw new Error(`Request failed (${response.status})`)
-  return response.json()
+  return api(url, { signal })
 }
-export default function Encyclopedia() {
+export default function Encyclopedia({ initialSpeciesId = null, user = null, onLogin }) {
   const [filters, setFilters] = useState(initial)
   const [catalog, setCatalog] = useState([])
   const [animals, setAnimals] = useState([])
-  const [selected, setSelected] = useState(null)
+  const [selected, setSelected] = useState(initialSpeciesId)
   const [detail, setDetail] = useState(null)
   const [loading, setLoading] = useState(true)
   const [error, setError] = useState('')
@@ -58,7 +58,7 @@ export default function Encyclopedia() {
       {selected ? <><button onClick={back} className="mb-6 flex items-center gap-2 font-semibold"><ArrowLeft size={18}/> Back to encyclopedia</button>
         {!detail ? <p role="status">{error ? 'Profile unavailable.' : 'Loading animal profile…'}</p> : <article className="overflow-hidden rounded-3xl border border-[#d9dfd2] bg-white">
           <div className="bg-[#244b3b] p-7 text-white md:p-10"><div className="mb-4 text-xs font-semibold uppercase tracking-widest text-emerald-200">Wildlife profile</div><h1 className="text-4xl font-bold md:text-5xl">{title(detail.common_name)}</h1><p className="mt-2 italic text-emerald-100">{detail.scientific_name}</p><span className={`mt-5 inline-block rounded-full px-3 py-1 text-sm font-medium ${riskStyle(detail.risk_level)}`}>{detail.risk_level} risk</span></div>
-          <div className="space-y-7 p-6 md:p-9"><AnimalPhoto key={detail.common_name} name={detail.common_name} profile/><dl className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">{fields.map(([key,label])=><div key={key} className="rounded-xl bg-stone-50 p-4"><dt className="text-xs font-bold uppercase tracking-wide text-stone-500">{label}</dt><dd className="mt-2">{detail[key] || 'Not available'}</dd></div>)}</dl><section><h2 className="mb-2 text-xl font-bold">Behavior</h2><p className="leading-relaxed">{detail.behavior}</p></section>{detail.is_hazardous && <section className="rounded-xl border border-amber-200 bg-amber-50 p-5 text-amber-950"><h2 className="mb-2 flex items-center gap-2 font-bold"><ShieldAlert size={20}/> Safety warning</h2><p>{detail.first_aid_guidance || 'Safety guidance unavailable.'}</p><p className="mt-3 text-sm">General information only. Do not rely on an AI identification for safety or medical decisions.</p></section>}</div>
+          <div className="space-y-7 p-6 md:p-9"><FavoriteButton key={detail.species_id} speciesId={detail.species_id} user={user} onLogin={onLogin} /><AnimalPhoto key={detail.common_name} name={detail.common_name} profile/><dl className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">{fields.map(([key,label])=><div key={key} className="rounded-xl bg-stone-50 p-4"><dt className="text-xs font-bold uppercase tracking-wide text-stone-500">{label}</dt><dd className="mt-2">{detail[key] || 'Not available'}</dd></div>)}</dl><section><h2 className="mb-2 text-xl font-bold">Behavior</h2><p className="leading-relaxed">{detail.behavior}</p></section>{detail.is_hazardous && <section className="rounded-xl border border-amber-200 bg-amber-50 p-5 text-amber-950"><h2 className="mb-2 flex items-center gap-2 font-bold"><ShieldAlert size={20}/> Safety warning</h2><p>{detail.first_aid_guidance || 'Safety guidance unavailable.'}</p><p className="mt-3 text-sm">General information only. Do not rely on an AI identification for safety or medical decisions.</p></section>}</div>
         </article>}</> : <>
         <section className="rounded-3xl bg-[#244b3b] p-8 text-white md:p-12"><p className="mb-4 flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-emerald-200"><Leaf size={16}/> Explore the natural world</p><h1 className="max-w-2xl text-4xl font-bold tracking-tight md:text-6xl">Discover wildlife.</h1><p className="mt-4 max-w-xl leading-relaxed text-emerald-100">Explore animal profiles, learn about their habitats and behavior, and understand potential safety risks.</p><p className="mt-7 text-sm font-medium">{catalog.length} animal categories in our collection</p></section>
         <section className="mt-7 rounded-2xl border border-[#d9dfd2] bg-white p-5"><div className="flex items-center gap-2 font-semibold"><SlidersHorizontal size={18}/> Explore the collection</div><div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-4"><label className="block text-sm font-medium">Search animals<div className="mt-1 flex items-center gap-2 rounded-lg border border-stone-300 px-3 py-2"><Search size={17}/><input className="w-full min-w-0 outline-none" placeholder="e.g. bear" value={filters.name} onChange={e=>change('name',e.target.value)}/></div></label>{[['habitat','Habitat'],['conservation_status','Conservation status'],['risk_level','Risk level']].map(([key,label])=><label key={key} className="block text-sm font-medium">{label}<select className="mt-1 w-full rounded-lg border border-stone-300 bg-white px-3 py-2" value={filters[key]} onChange={e=>change(key,e.target.value)}><option value="">All</option>{options(key).map(v=><option key={v}>{v}</option>)}</select></label>)}</div><button onClick={()=>setFilters(initial)} className="mt-4 text-sm font-semibold underline">Clear filters</button></section>
