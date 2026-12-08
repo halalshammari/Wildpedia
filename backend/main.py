@@ -7,6 +7,7 @@ from authentication.router import router as auth_router
 from favorites.router import router as favorites_router
 from scan_history.router import router as history_router
 from encyclopedia.species_api import router as species_router
+from classification.router import router as classification_router
 
 app = FastAPI(
     title="Wildpedia API",
@@ -19,6 +20,7 @@ app.include_router(species_router)
 app.include_router(auth_router)
 app.include_router(favorites_router)
 app.include_router(history_router)
+app.include_router(classification_router)
 
 
 @app.middleware("http")
