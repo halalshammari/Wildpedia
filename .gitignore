@@ -248,3 +248,6 @@ dist/
 
 # Private user scan images
 private_uploads/
+
+# Incomplete verified model downloads
+*.download

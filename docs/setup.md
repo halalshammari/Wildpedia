@@ -30,6 +30,8 @@ cd backend
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
+python ../ai_model/setup_model.py
+python ../ai_model/check_model.py
 cp .env.example .env
 # Edit .env with your own local database credentials and generated JWT_SECRET.
 python test_connection.py
@@ -88,7 +90,9 @@ using `POST /api/identify` (see below).
 1. Database: create and seed it once (see Database above).
 2. Backend: `pip install -r requirements.txt` now also installs `torch` and `torchvision`.
    Set `DB_*` and `JWT_SECRET` in `backend/.env`; optionally `CONFIDENCE_THRESHOLD`.
-3. Download the verified checkpoint to `ai_model/models/best_model.pth`.
+3. From the repository root, run `python ai_model/setup_model.py` and then
+   `python ai_model/check_model.py` in that same backend environment. The first command
+   downloads and verifies the external checkpoint; the second runs real inference.
 4. `python -m uvicorn main:app --reload` from `backend/`, `npm run dev` from `frontend/`.
 
 If PyTorch or the checkpoint is missing, the API still starts; only `/api/identify`
@@ -98,3 +102,39 @@ returns 503 and the encyclopedia and account features keep working.
 
 See [Student 3 guide](student3.md) for JWT_SECRET setup, account/favorites/history
 usage and the classification integration handoff.
+
+## Repair the “identification temporarily unavailable” error
+
+That message means the model failed to load or predict; it is not a low-confidence
+result. The backend terminal logs the exception under “Animal identification model
+failed”. A Git clone does not contain `best_model.pth` because weights are external.
+
+After updating the code, activate the same virtual environment used to run FastAPI.
+Run these commands **from the repository root**:
+
+```sh
+python -m pip install -r backend/requirements.txt
+python ai_model/setup_model.py
+python ai_model/check_model.py
+```
+
+Then stop/restart the backend from `backend/`:
+
+```sh
+python -m uvicorn main:app --reload
+```
+
+The setup command is safe to repeat: it skips an already verified model and never
+replaces an existing file with an incomplete download or a Google Drive HTML page.
+It verifies 44,889,163 bytes and the SHA-256 in `ai_model/models/resources.json`.
+It downloads no dataset and performs no training. `--check` verifies without network.
+
+The model check uses the included lion image. It must print an actual prediction
+before the browser demo. If importing an AI library fails, make sure these commands
+and Uvicorn use the **same Python environment**, and read the reported exception.
+Use Python 3.13 for this setup. No GPU is required; the classifier uses CPU
+when CUDA is unavailable. Existing database credentials and JWT_SECRET are unchanged.
+
+A browser on a colleague's laptop uses the model on the machine running its backend.
+Downloading the weights on another laptop will not repair that backend. Each fresh
+backend installation needs the setup step once.

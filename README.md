@@ -23,3 +23,17 @@ See [setup](docs/setup.md), [external resources](docs/external-resources.md),
 [import notes](docs/import-notes.md), and [verification](docs/verification.md).
 The dataset and model weights remain external; credentials and generated files
 are ignored. Imported results are historical evidence, not a new training run.
+
+## Before the identification demo
+
+Activate your backend Python environment and run from the repository root:
+
+```sh
+python -m pip install -r backend/requirements.txt
+python ai_model/setup_model.py
+python ai_model/check_model.py
+```
+
+Then start the backend and frontend as described in [setup](docs/setup.md).
+The model is external and must be installed on the machine running the backend.
+See the setup guide for the “identification temporarily unavailable” repair steps.

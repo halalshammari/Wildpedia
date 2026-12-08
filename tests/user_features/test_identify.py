@@ -133,3 +133,30 @@ def test_confidence_threshold_setting(monkeypatch, value, expected):
     else:
         monkeypatch.setenv('CONFIDENCE_THRESHOLD', value)
     assert cr.confidence_threshold() == expected
+
+
+def test_missing_checkpoint_returns_503_with_other_features_available(environment, monkeypatch):
+    import ai_model.setup_model as setup
+    client, _, folder = environment
+    monkeypatch.setattr(setup, 'MODEL_DIR', folder)
+    # Keep a valid manifest lookup while pointing the model location at an empty directory.
+    resource = {'name': 'best_model.pth', 'bytes': 10, 'sha256': '0' * 64}
+    monkeypatch.setattr(setup, 'model_resource', lambda: resource)
+    cr.get_classifier.cache_clear()
+    try:
+        response = identify(client, picture())
+        assert response.status_code == 503
+        assert 'temporarily unavailable' in response.json()['detail']
+        assert client.get('/api/species').status_code == 200
+    finally:
+        cr.get_classifier.cache_clear()
+
+
+def test_missing_species_explains_why_history_was_not_saved(environment, monkeypatch):
+    client, sessions, folder = environment
+    use_model(monkeypatch, dict(RECOGNIZED, animal='unmapped_model_label'))
+    headers, _ = account(client)
+    response = identify(client, picture(), headers)
+    assert response.status_code == 200
+    assert 'could not be saved' in response.json()['save_warning']
+    assert rows(sessions) == [] and list(folder.iterdir()) == []

@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { Camera, ImageUp, ShieldAlert } from 'lucide-react'
 import { api } from './api.js'
 
@@ -15,21 +15,19 @@ export default function Identify({ user, onSpecies, onScan, onLogin }) {
   const [error, setError] = useState('')
   const [result, setResult] = useState(null)
 
-  useEffect(() => {
-    if (!file) { setPreview(null); return }
-    const url = URL.createObjectURL(file)
-    setPreview(url)
-    return () => URL.revokeObjectURL(url)
-  }, [file])
+  const request = useRef(null)
+  useEffect(() => () => { if (preview) URL.revokeObjectURL(preview) }, [preview])
+  useEffect(() => () => request.current?.abort(), [])
 
   function choose(event) {
     const chosen = event.target.files[0]
     event.target.value = ''
-    setResult(null); setError('')
-    if (!chosen) return
+    if (!chosen || busy) return
+    setResult(null); setError(''); setPreview(null)
     if (!TYPES.includes(chosen.type)) { setFile(null); setError('Please choose a JPEG or PNG image.'); return }
     if (chosen.size > MAX_BYTES) { setFile(null); setError('That image is larger than 10 MB. Please choose a smaller one.'); return }
     setFile(chosen)
+    setPreview(URL.createObjectURL(chosen))
   }
 
   async function submit() {
@@ -37,8 +35,9 @@ export default function Identify({ user, onSpecies, onScan, onLogin }) {
     setBusy(true); setError(''); setResult(null)
     const body = new FormData()
     body.append('file', file)
-    try { setResult(await api('/api/identify', { method: 'POST', body })) }
-    catch (e) { setError(e.message) }
+    request.current = new AbortController()
+    try { setResult(await api('/api/identify', { method: 'POST', body, signal: request.current.signal })) }
+    catch (e) { if (e.name !== 'AbortError') setError(e.message) }
     finally { setBusy(false) }
   }
 
@@ -48,8 +47,8 @@ export default function Identify({ user, onSpecies, onScan, onLogin }) {
     <p className="mt-3 text-stone-600">Use one clear photo of a single animal. {user ? 'Your scan is saved to your scan history.' : 'Guests can identify animals, but scans are not saved.'}</p>
     <div className="mt-6 rounded-2xl border border-stone-200 bg-white p-6">
       <div className="flex flex-wrap gap-3">
-        <label className={pick}><ImageUp size={18} /> Choose a photo<input type="file" accept="image/jpeg,image/png" onChange={choose} className="sr-only" /></label>
-        <label className={pick}><Camera size={18} /> Take a photo<input type="file" accept="image/jpeg,image/png" capture="environment" onChange={choose} className="sr-only" /></label>
+        <label className={pick}><ImageUp size={18} /> Choose a photo<input type="file" disabled={busy} accept="image/jpeg,image/png" onChange={choose} className="sr-only" /></label>
+        <label className={pick}><Camera size={18} /> Take a photo<input type="file" disabled={busy} accept="image/jpeg,image/png" capture="environment" onChange={choose} className="sr-only" /></label>
       </div>
       {preview && <img src={preview} alt="Your selected photo" className="mt-5 max-h-80 w-full rounded-lg bg-stone-100 object-contain" />}
       <button onClick={submit} disabled={!file || busy} className="mt-5 rounded-lg bg-[#244b3b] px-5 py-3 font-semibold text-white disabled:opacity-50">{busy ? 'Identifying…' : 'Identify'}</button>
