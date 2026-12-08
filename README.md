@@ -6,8 +6,9 @@ This branch organizes the existing team contributions. The encyclopedia database
 FastAPI endpoints and React interface are imported from the database ZIP. Ola's
 training notebook, ResNet18 scripts and recorded results are imported from Drive.
 Student 3 adds authentication, favorites and private scan-history screens/APIs.
-The classification API remains unfinished; automatic scan recording awaits its integration.
-See [Student 3 setup and handoff](docs/student3.md).
+Student 4 integrates the classification API (`POST /api/identify`), scan recording and the
+Home/Identify screens; see [integration notes](docs/integration.md).
+See also [Student 3 setup and handoff](docs/student3.md).
 
 ```text
 backend/        FastAPI app, database connection and feature modules

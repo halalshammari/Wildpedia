@@ -26,7 +26,7 @@ app.include_router(classification_router)
 @app.middleware("http")
 async def private_responses(request: Request, call_next):
     response = await call_next(request)
-    if request.url.path.startswith(("/api/auth", "/api/favorites", "/api/history")):
+    if request.url.path.startswith(("/api/auth", "/api/favorites", "/api/history", "/api/identify")):
         response.headers["Cache-Control"] = "no-store"
     return response
 

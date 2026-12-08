@@ -80,7 +80,19 @@ The supplied preparation script deletes and rebuilds its output directory; use
 only the disposable `data/processed` location. The notebook preserves Ola's Colab
 workflow, including `/content/drive/MyDrive/Wildpedia` and starter ZIP paths.
 Adapt those Drive paths to your own copy; it is not a local application launcher.
-The classification API is still a placeholder; inference is currently CLI-only.
+The backend uses the same checkpoint: place it at `ai_model/models/best_model.pth` before
+using `POST /api/identify` (see below).
+
+## Running the whole application
+
+1. Database: create and seed it once (see Database above).
+2. Backend: `pip install -r requirements.txt` now also installs `torch` and `torchvision`.
+   Set `DB_*` and `JWT_SECRET` in `backend/.env`; optionally `CONFIDENCE_THRESHOLD`.
+3. Download the verified checkpoint to `ai_model/models/best_model.pth`.
+4. `python -m uvicorn main:app --reload` from `backend/`, `npm run dev` from `frontend/`.
+
+If PyTorch or the checkpoint is missing, the API still starts; only `/api/identify`
+returns 503 and the encyclopedia and account features keep working.
 
 ## Student 3 account features
 

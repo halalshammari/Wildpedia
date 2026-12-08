@@ -88,6 +88,9 @@ return 404. History JSON contains an authenticated `image_url`, not a storage pa
 
 ## Student 1 handoff: save authenticated scans
 
+> Status: integrated in `backend/classification/router.py` (`POST /api/identify`); see
+> [integration notes](integration.md). The description below is kept for reference.
+
 Import `optional_user` as a dependency of the future classification endpoint.
 It returns the verified user or `None` for a guest; invalid supplied credentials
 are rejected. Never accept a user ID, species result or image path from the client
