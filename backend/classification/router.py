@@ -54,6 +54,14 @@ def confidence_threshold():
 def get_classifier():
     # Imported here so the API still starts (encyclopedia, accounts) when PyTorch or the
     # model file is missing. A failed load is not cached, so it is retried on the next request.
+    from ai_model.setup_model import MODEL_DIR, model_resource, verify
+    resource = model_resource()
+    if not verify(MODEL_DIR / resource["name"], resource):
+        raise FileNotFoundError(
+            "Missing or invalid trained checkpoint. From the repository root run: "
+            "python ai_model/setup_model.py, then python ai_model/check_model.py "
+            "using the same Python environment as the backend."
+        )
     from ai_model.classifier import AnimalClassifier
     return AnimalClassifier(threshold=confidence_threshold())
 
@@ -148,6 +156,7 @@ def identify_animal(
     recordable = user is not None and (species is not None or not result["recognized"])
     if user is not None and not recordable:
         logger.warning("Recognized label %r has no species record; scan not saved", result["animal"])
+        result["save_warning"] = "This animal is missing from the encyclopedia, so the scan could not be saved."
     if recordable:
         try:
             # The model reports a percentage (0-100); scan_history stores a fraction (0-1).

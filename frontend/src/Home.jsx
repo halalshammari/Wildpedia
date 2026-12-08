@@ -9,6 +9,6 @@ export default function Home({ onNavigate }) {
       <button onClick={() => onNavigate('identify')} className="flex items-center gap-2 rounded-lg bg-white px-5 py-3 font-semibold text-[#244b3b] focus-visible:ring-2 focus-visible:ring-emerald-200"><Camera size={18} /> Identify an animal</button>
       <button onClick={() => onNavigate('encyclopedia')} className="flex items-center gap-2 rounded-lg border border-emerald-200 px-5 py-3 font-semibold focus-visible:ring-2 focus-visible:ring-emerald-200"><BookOpen size={18} /> Browse the encyclopedia</button>
     </div>
-    <p className="mt-8 max-w-xl text-sm text-emerald-100">Identification works only for the animals in our collection and says so when it is unsure, rather than guessing.</p>
+    <p className="mt-8 max-w-xl text-sm text-emerald-100">The model is trained on 50 animal categories. Low-confidence results are flagged, but even confident predictions can be wrong.</p>
   </section>
 }
